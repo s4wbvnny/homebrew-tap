@@ -1,13 +1,13 @@
 cask "bettertether" do
-  version "0.9.2"
+  version "0.9.3"
 
   on_arm do
-    sha256 "318a15ef0f803b7f4faea4210d976d62fe8e6a812245925308b16d0776aa8e15"
-    url "https://github.com/s4wbvnny/BetterTether/releases/download/v#{version}/BetterTether-#{version}-arm64.dmg"
+    sha256 "f096f6da7679188935a48cd8abb47a3e7d25458a6f217e32449816620aa97f47"
+    url "https://github.com/s4wbvnny/BetterTether/releases/download/v0.9.3/BetterTether-0.9.3-arm64.dmg"
   end
   on_intel do
-    sha256 "cdf3aa44d8366b0c3efb666e4025aa1a30474ac81bf5e4e8ff6ef17591f02dd5"
-    url "https://github.com/s4wbvnny/BetterTether/releases/download/v#{version}/BetterTether-#{version}-x64.dmg"
+    sha256 "b76ec93fd602424e8fd571c4bcfe971b02379036e7c811434083e56525bb6412"
+    url "https://github.com/s4wbvnny/BetterTether/releases/download/v0.9.3/BetterTether-0.9.3-x64.dmg"
   end
 
   name "BetterTether"
